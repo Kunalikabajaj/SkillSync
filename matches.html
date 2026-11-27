@@ -1,0 +1,35 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Matches - SkillSync</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body onload="showMatches()">
+
+<header>
+    <h2>SkillSync.</h2>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="search.html">Explore Students</a>
+    </nav>
+</header>
+
+<main>
+    <h1>Find Your Skill Matches</h1>
+    <p>Students you can learn from and share your knowledge with.</p>
+
+    <div class="match-options">
+        <button onclick="showMatches('all')">All Matches</button>
+        <button onclick="showMatches('teach')">People Who Can Teach Me</button>
+        <button onclick="showMatches('learn')">People I Can Teach</button>
+    </div>
+
+    <div id="matchesList"></div>
+</main>
+
+</body>
+</html>

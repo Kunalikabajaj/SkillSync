@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - SkillSync</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h2>SkillSync.</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="register.html">Sign Up</a>
+    </nav>
+</header>
+
+<main>
+    <h1>Welcome Back!</h1>
+    <p>Login to continue your learning journey.</p>
+
+    <form onsubmit="loginUser(event)">
+        <label>Email Address</label>
+        <input type="email" id="email" required>
+
+        <label>Password</label>
+        <input type="password" id="password" required>
+
+        <button type="submit">Login</button>
+
+        <p>New to SkillSync? <a href="register.html">Create Account</a></p>
+    </form>
+</main>
+
+</body>
+</html>

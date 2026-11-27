@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback - SkillSync</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h2>SkillSync.</h2>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+    </nav>
+</header>
+
+<main>
+    <h1>Share Your Feedback</h1>
+    <p>Your suggestions help us improve SkillSync.</p>
+
+    <form onsubmit="submitFeedback(event)">
+        <label>Your Feedback</label>
+        <textarea id="feedback" placeholder="Write your suggestions here..." required></textarea>
+        <button type="submit">Submit Feedback</button>
+    </form>
+</main>
+
+</body>
+</html>

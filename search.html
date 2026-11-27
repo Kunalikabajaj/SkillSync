@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Students - SkillSync</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+<header>
+    <h2>SkillSync.</h2>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="matches.html">My Matches</a>
+    </nav>
+</header>
+
+<main>
+    <h1>Explore Students</h1>
+    <p>Find students who can teach you something new.</p>
+
+    <form onsubmit="searchSkills(event)">
+        <label>Search by Skill</label>
+        <input type="text" id="searchInput" placeholder="Example: Python, Design, Photography">
+        <button type="submit">Search</button>
+    </form>
+
+    <div id="searchResults"></div>
+
+    <button onclick="showAllStudents()">Explore All Students</button>
+    <div id="allStudents"></div>
+</main>
+
+</body>
+</html>

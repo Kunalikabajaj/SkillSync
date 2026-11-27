@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Skills - SkillSync</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body onload="loadSkills()">
+
+<header>
+    <h2>SkillSync.</h2>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="index.html" onclick="logoutUser()">Logout</a>
+    </nav>
+</header>
+
+<main>
+    <h1>My Skills</h1>
+    <p>Tell us what you can teach and what you want to learn.</p>
+
+    <form onsubmit="saveSkills(event)">
+        <label>Skills I Can Teach</label>
+        <input type="text" id="teach" placeholder="Example: Python" required>
+
+        <label>Skills I Want to Learn</label>
+        <input type="text" id="learn" placeholder="Example: Graphic Design" required>
+
+        <button type="submit">Save Skills</button>
+    </form>
+
+    <div id="savedSkills"></div>
+</main>
+
+</body>
+</html>

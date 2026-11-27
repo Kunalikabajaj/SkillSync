@@ -1,0 +1,37 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile - SkillSync</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body onload="loadProfile()">
+
+<header>
+    <h2>SkillSync.</h2>
+    <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="index.html" onclick="logoutUser()">Logout</a>
+    </nav>
+</header>
+
+<main>
+    <h1>My Profile</h1>
+    <p>Tell other students a little about yourself.</p>
+
+    <form onsubmit="saveProfile(event)">
+        <label>Your Name</label>
+        <input type="text" id="profileName" required>
+
+        <label>About Me</label>
+        <textarea id="about" placeholder="Write something about yourself..." required></textarea>
+
+        <button type="submit">Save Profile</button>
+    </form>
+</main>
+
+</body>
+</html>
